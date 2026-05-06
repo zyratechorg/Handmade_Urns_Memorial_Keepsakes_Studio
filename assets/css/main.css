@@ -1,0 +1,592 @@
+/* =========================================================
+   MAIN.CSS — Global Design System
+   Handmade Urns & Memorial Keepsakes Studio
+   ========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&family=DM+Sans:wght@300;400;500&display=swap');
+
+/* ─── CSS Custom Properties ─────────────────────────────── */
+:root {
+  /* Backgrounds */
+  --bg-primary:       #FDFAF6;
+  --bg-secondary:     #F5EFE6;
+  --bg-tertiary:      #EDE4D8;
+  --card-bg:          #FFFFFF;
+  --glass-bg:         rgba(255,255,255,0.12);
+  --glass-border:     rgba(201,168,76,0.18);
+
+  /* Accents */
+  --gold:             #C9A84C;
+  --gold-light:       #E2C97E;
+  --gold-dark:        #A8863A;
+  --gold-subtle:      #F8F0DC;
+
+  /* Typography */
+  --text-primary:     #2C2825;
+  --text-secondary:   #5A524A;
+  --text-muted:       #8A7E74;
+  --text-inverse:     #FDFAF6;
+
+  /* Borders */
+  --border:           #E2D9CE;
+  --border-dark:      #CEC0B2;
+
+  /* Shadows */
+  --shadow-sm:        0 2px 8px rgba(44,40,37,0.06);
+  --shadow-md:        0 6px 24px rgba(44,40,37,0.10);
+  --shadow-lg:        0 16px 48px rgba(44,40,37,0.14);
+  --shadow-gold:      0 4px 20px rgba(201,168,76,0.20);
+
+  /* Typography Scale */
+  --font-serif:       'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+  --font-sans:        'Inter', 'DM Sans', system-ui, sans-serif;
+
+  /* Spacing */
+  --section-py:       96px;
+  --container-max:    1260px;
+
+  /* Radius */
+  --radius-sm:        4px;
+  --radius-md:        8px;
+  --radius-lg:        16px;
+  --radius-xl:        24px;
+  --radius-pill:      999px;
+
+  /* Transitions */
+  --trans-fast:       0.18s ease;
+  --trans-base:       0.28s ease;
+  --trans-slow:       0.45s ease;
+
+  /* Header */
+  --header-h:         76px;
+}
+
+/* ─── Dark Mode Variables ───────────────────────────────── */
+.dark {
+  --bg-primary:       #131110;
+  --bg-secondary:     #1A1714;
+  --bg-tertiary:      #221F1B;
+  --card-bg:          #1E1B17;
+  --glass-bg:         rgba(20,18,16,0.60);
+  --glass-border:     rgba(201,168,76,0.14);
+
+  --gold:             #D4B56A;
+  --gold-light:       #E8CF94;
+  --gold-dark:        #BFA056;
+  --gold-subtle:      #1E1A10;
+
+  --text-primary:     #EDE8DF;
+  --text-secondary:   #BDB3A8;
+  --text-muted:       #8A7E74;
+  --text-inverse:     #131110;
+
+  --border:           #2E2A24;
+  --border-dark:      #3A3530;
+
+  --shadow-sm:        0 2px 8px rgba(0,0,0,0.28);
+  --shadow-md:        0 6px 24px rgba(0,0,0,0.36);
+  --shadow-lg:        0 16px 48px rgba(0,0,0,0.48);
+}
+
+/* ─── Base Reset ────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.7;
+  transition: background-color var(--trans-base), color var(--trans-base);
+  overflow-x: hidden;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+a  { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+button { cursor: pointer; border: none; background: none; font-family: inherit; }
+
+/* ─── Typography ─────────────────────────────────────────── */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--text-primary);
+}
+
+h1 { font-size: clamp(2.4rem, 5vw, 4rem); }
+h2 { font-size: clamp(1.8rem, 3.5vw, 2.8rem); }
+h3 { font-size: clamp(1.3rem, 2.5vw, 1.8rem); }
+h4 { font-size: 1.25rem; }
+h5 { font-size: 1.05rem; }
+
+p { color: var(--text-secondary); font-size: 1rem; }
+
+.lead { font-size: 1.125rem; line-height: 1.8; }
+.caption { font-size: 0.825rem; color: var(--text-muted); letter-spacing: 0.04em; }
+.overline {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+/* ─── Container ──────────────────────────────────────────── */
+.container-custom {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: 24px;
+}
+
+/* ─── Section Utilities ──────────────────────────────────── */
+.section { padding-block: var(--section-py); }
+.section-sm { padding-block: 60px; }
+.section-lg { padding-block: 120px; }
+
+.section-header { text-align: center; margin-bottom: 56px; }
+.section-header h2 { margin-bottom: 16px; }
+.section-header p { max-width: 560px; margin-inline: auto; }
+.section-divider {
+  width: 48px; height: 2px;
+  background: var(--gold);
+  margin: 16px auto;
+}
+
+/* ─── Button System ──────────────────────────────────────── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  padding: 13px 34px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid transparent;
+  transition: all var(--trans-base);
+  white-space: nowrap;
+  line-height: 1;
+}
+
+.btn-primary {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: #fff;
+}
+.btn-primary:hover {
+  background: var(--gold-dark);
+  border-color: var(--gold-dark);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-gold);
+}
+
+.btn-secondary {
+  background: transparent;
+  border-color: var(--gold);
+  color: var(--gold);
+}
+.btn-secondary:hover {
+  background: var(--gold-subtle);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-gold);
+}
+
+.btn-dark {
+  background: var(--text-primary);
+  border-color: var(--text-primary);
+  color: var(--text-inverse);
+}
+.btn-dark:hover {
+  background: var(--text-secondary);
+  transform: translateY(-1px);
+}
+
+.btn-lg { padding: 16px 44px; font-size: 0.95rem; }
+.btn-sm { padding: 9px 22px; font-size: 0.82rem; }
+.btn-full { width: 100%; }
+
+/* ─── Card ───────────────────────────────────────────────── */
+.card-memorial {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: all var(--trans-base);
+  box-shadow: var(--shadow-sm);
+}
+.card-memorial:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--gold-light);
+}
+
+/* ─── Gold Accent Line ───────────────────────────────────── */
+.gold-line {
+  display: block;
+  width: 56px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--gold), transparent);
+  margin-bottom: 20px;
+}
+.gold-line.centered { margin-inline: auto; }
+
+/* ─── Glassmorphism ──────────────────────────────────────── */
+.glass {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+}
+
+/* ─── Background Variants ────────────────────────────────── */
+.bg-primary   { background-color: var(--bg-primary); }
+.bg-secondary { background-color: var(--bg-secondary); }
+.bg-tertiary  { background-color: var(--bg-tertiary); }
+.bg-dark      { background-color: var(--text-primary); color: var(--text-inverse); }
+.bg-gold      { background-color: var(--gold); color: #fff; }
+.bg-gold-subtle { background-color: var(--gold-subtle); }
+
+/* ─── Text Utilities ─────────────────────────────────────── */
+.text-gold    { color: var(--gold); }
+.text-muted   { color: var(--text-muted); }
+.text-center  { text-align: center; }
+.text-serif   { font-family: var(--font-serif); }
+.italic       { font-style: italic; }
+
+/* ─── Animations ─────────────────────────────────────────── */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(28px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes shimmer {
+  0%   { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+@keyframes pulse-gold {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(201,168,76,0.3); }
+  50%       { box-shadow: 0 0 0 8px rgba(201,168,76,0); }
+}
+
+.animate-fade-up   { animation: fadeInUp 0.7s ease both; }
+.animate-fade-in   { animation: fadeIn 0.6s ease both; }
+
+.delay-100 { animation-delay: 0.1s; }
+.delay-200 { animation-delay: 0.2s; }
+.delay-300 { animation-delay: 0.3s; }
+.delay-400 { animation-delay: 0.4s; }
+.delay-500 { animation-delay: 0.5s; }
+
+/* Scroll-reveal utility */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.65s ease, transform 0.65s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ─── Dividers ───────────────────────────────────────────── */
+.ornament {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: center;
+  margin-block: 20px;
+  color: var(--gold);
+  font-size: 0.8rem;
+  letter-spacing: 0.2em;
+}
+.ornament::before, .ornament::after {
+  content: '';
+  flex: 1;
+  max-width: 80px;
+  height: 1px;
+  background: var(--gold);
+  opacity: 0.4;
+}
+
+/* ─── Stars ──────────────────────────────────────────────── */
+.stars { color: var(--gold); font-size: 0.85rem; letter-spacing: 2px; }
+
+/* ─── Badge ──────────────────────────────────────────────── */
+.badge-memorial {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: var(--gold-subtle);
+  color: var(--gold);
+  border: 1px solid rgba(201,168,76,0.25);
+}
+
+/* ─── Form Elements ──────────────────────────────────────── */
+.form-field {
+  width: 100%;
+  padding: 13px 18px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--card-bg);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  transition: border-color var(--trans-fast), box-shadow var(--trans-fast);
+  outline: none;
+}
+.form-field:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(201,168,76,0.12);
+}
+.form-field::placeholder { color: var(--text-muted); }
+
+.form-label {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 6px;
+  letter-spacing: 0.04em;
+}
+
+.form-group { margin-bottom: 20px; }
+
+/* ─── Scroll Bar ─────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-secondary); }
+::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 4px; }
+
+/* ─── Selection ──────────────────────────────────────────── */
+::selection { background: rgba(201,168,76,0.22); }
+
+/* ─── RTL Overrides (base) ───────────────────────────────── */
+[dir="rtl"] .gold-line { background: linear-gradient(270deg, var(--gold), transparent); }
+[dir="rtl"] .ornament::before, [dir="rtl"] .ornament::after { transform: scaleX(-1); }
+
+/* ─── Responsive Helpers ─────────────────────────────────── */
+@media (max-width: 991px) {
+  :root { --section-py: 64px; }
+}
+@media (max-width: 575px) {
+  :root { --section-py: 48px; }
+  .btn { padding: 12px 24px; font-size: 0.875rem; }
+}
+
+/* ─── Product Grid Layout ───────────────────────────────── */
+@media (min-width: 992px) {
+  .product-3x3-grid {
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 40px !important;
+  }
+}
+@media (max-width: 991px) and (min-width: 768px) {
+  .product-3x3-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+@media (max-width: 767px) {
+  .product-3x3-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* ─── Masterpiece Cards ─────────────────────────────────── */
+.masterpiece-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 48px;
+}
+
+.masterpiece-card {
+  position: relative;
+  background: var(--card-bg);
+  padding: 0;
+  border: none;
+  transition: all var(--trans-slow);
+  overflow: visible;
+}
+
+.masterpiece-card .product-img-wrap {
+  aspect-ratio: 4/5;
+  margin-bottom: 24px;
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--border);
+}
+
+.masterpiece-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--trans-slow);
+}
+
+.masterpiece-card:hover img {
+  transform: scale(1.08);
+}
+
+.masterpiece-card .badge-limited {
+  position: absolute;
+  top: -12px;
+  right: -12px;
+  background: var(--gold);
+  color: #fff;
+  padding: 8px 16px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  z-index: 10;
+  box-shadow: var(--shadow-sm);
+}
+
+.masterpiece-card .masterpiece-info {
+  padding: 0 8px;
+}
+
+.masterpiece-card .masterpiece-name {
+  font-size: 1.4rem;
+  margin-bottom: 8px;
+  color: inherit;
+}
+
+.masterpiece-card .masterpiece-desc {
+  font-size: 0.9rem;
+  color: inherit;
+  opacity: 0.8;
+  margin-bottom: 16px;
+  font-style: italic;
+}
+
+.masterpiece-card .masterpiece-price {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  color: var(--gold-dark);
+  font-size: 1.1rem;
+}
+
+.masterpiece-card::after {
+  content: '';
+  position: absolute;
+  inset: -12px;
+  border: 1px solid var(--gold-light);
+  opacity: 0;
+  transition: opacity var(--trans-base);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.masterpiece-card:hover::after {
+  opacity: 1;
+}
+
+/* ─── Compact Shop Grid ─────────────────────────────────── */
+.shop-compact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 24px;
+}
+
+.shop-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  transition: all var(--trans-base);
+  display: flex;
+  flex-direction: column;
+}
+
+.shop-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--gold-light);
+}
+
+.shop-card .card-img {
+  aspect-ratio: 1/1;
+  overflow: hidden;
+  position: relative;
+}
+
+.shop-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--trans-slow);
+}
+
+.shop-card:hover img {
+  transform: scale(1.1);
+}
+
+.shop-card .card-body {
+  padding: 16px;
+  flex-grow: 1;
+}
+
+.shop-card .card-cat {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  color: var(--gold);
+  letter-spacing: 0.05em;
+  margin-bottom: 4px;
+  display: block;
+}
+
+.shop-card .card-title {
+  font-size: 1rem;
+  margin-bottom: 8px;
+  font-family: var(--font-sans);
+  font-weight: 600;
+}
+
+.shop-card .card-price {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.shop-card .card-footer {
+  padding: 12px 16px;
+  border-top: 1px solid var(--border);
+}
+
+@media (min-width: 1200px) {
+  .shop-compact-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+/* ─── Utilities ────────────────────────────────────────── */
+.glass {
+  background: rgba(253, 250, 246, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: var(--shadow-lg);
+  border-radius: var(--radius-lg);
+}
+.dark .glass {
+  background: rgba(19, 17, 16, 0.9);
+  border-color: rgba(255, 255, 255, 0.1);
+}
+.p-3 { padding: 16px; }
+.p-4 { padding: 24px; }
