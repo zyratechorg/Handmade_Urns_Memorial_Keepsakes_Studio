@@ -197,6 +197,12 @@
   grid-template-columns: 1.6fr 1fr 1fr 1.4fr;
   gap: 48px;
 }
+@media (max-width: 1200px) {
+  .footer-grid { gap: 32px; }
+}
+@media (max-width: 1024px) {
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
 .footer-heading {
   font-family: var(--font-serif);
   font-size: 1rem;
@@ -670,7 +676,7 @@
 }
 
 /* ─── RESPONSIVE ─────────────────────────────────────────── */
-@media (max-width: 1100px) {
+@media (max-width: 991px) {
   .header-nav { display: none; }
   .header-cta { display: none; }
   .nav-dashboard { display: none; }

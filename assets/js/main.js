@@ -6,17 +6,6 @@
 (() => {
   'use strict';
 
-  /* ── Shared Component Loader ─────────────────────────── */
-  async function loadComponent(selector, url) {
-    const el = document.querySelector(selector);
-    if (!el) return;
-    try {
-      const res = await fetch(url);
-      if (!res.ok) return;
-      el.innerHTML = await res.text();
-      el.querySelector && el.dispatchEvent(new Event('component:loaded'));
-    } catch (e) { console.warn('Component load failed:', url, e); }
-  }
 
   /* ── Theme ───────────────────────────────────────────── */
   function initTheme() {
@@ -271,34 +260,12 @@
     }, 3000);
   };
 
-  /* ── Component Loader ────────────────────────────────── */
-  async function loadComponent(selector, url) {
-    const el = document.querySelector(selector);
-    if (!el) return;
-    try {
-      const res = await fetch(url);
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      const html = await res.text();
-      el.innerHTML = html;
-      // Dispatch event for any page-specific inits
-      el.dispatchEvent(new Event('component:loaded', { bubbles: true }));
-    } catch (e) {
-      console.error(`Failed to load component [${url}] into [${selector}]:`, e);
-    }
-  }
-
   /* ── Init ────────────────────────────────────────────── */
-  async function init() {
+  function init() {
     initTheme();
     initDir();
 
-    // Load shared components
-    await Promise.all([
-      loadComponent('#header-placeholder', 'components/header.html'),
-      loadComponent('#footer-placeholder', 'components/footer.html')
-    ]);
-
-    // Post-load inits
+    // Post-load inits (run immediately as headers are hardcoded)
     initHeaderScroll();
     initDrawer();
     highlightNav();
