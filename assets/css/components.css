@@ -282,6 +282,55 @@
 .footer-bottom-links { display: flex; gap: 20px; }
 .footer-bottom-links a { font-size: 0.8rem; color: var(--text-muted); transition: color var(--trans-fast); }
 .footer-bottom-links a:hover { color: var(--gold); }
+/* ─── BACK TO TOP ────────────────────────────────────────── */
+.back-to-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 44px;
+  height: 44px;
+  background: var(--card-bg);
+  color: var(--gold);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 2000;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px);
+  transition: all var(--trans-base);
+  box-shadow: var(--shadow-md);
+}
+.back-to-top.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+.back-to-top:hover {
+  background: var(--gold);
+  color: #fff;
+  border-color: var(--gold);
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}
+.back-to-top svg {
+  transition: transform var(--trans-fast);
+}
+.back-to-top:hover svg {
+  transform: translateY(-2px);
+}
+
+@media (max-width: 767px) {
+  .back-to-top {
+    bottom: 20px;
+    right: 20px;
+    width: 40px;
+    height: 40px;
+  }
+}
 
 /* ─── PRODUCT CARDS ──────────────────────────────────────── */
 .product-card {
@@ -381,25 +430,47 @@
   background: var(--card-bg);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  padding: 36px 32px;
+  padding: 44px 36px;
   position: relative;
   box-shadow: var(--shadow-sm);
+  transition: all var(--trans-base);
+  display: flex;
+  flex-direction: column;
+}
+.testimonial-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--gold-light);
 }
 .testimonial-card::before {
   content: '\201C';
   font-family: var(--font-serif);
-  font-size: 5rem;
+  font-size: 5.5rem;
   color: var(--gold);
-  opacity: 0.15;
+  opacity: 0.12;
   position: absolute;
-  top: 12px; left: 24px;
+  top: 10px; left: 24px;
   line-height: 1;
 }
-.testimonial-text { font-style: italic; color: var(--text-secondary); line-height: 1.8; margin-bottom: 24px; position: relative; z-index: 1; }
-.testimonial-author { display: flex; align-items: center; gap: 12px; }
-.testimonial-avatar { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; border: 2px solid var(--gold-light); }
-.testimonial-name { font-weight: 600; font-size: 0.9rem; color: var(--text-primary); }
-.testimonial-role { font-size: 0.78rem; color: var(--text-muted); }
+.testimonial-text { 
+  font-style: italic; 
+  color: var(--text-secondary); 
+  line-height: 1.8; 
+  margin-bottom: 28px; 
+  position: relative; 
+  z-index: 1;
+  font-size: 1.05rem;
+}
+.testimonial-author { 
+  display: flex; 
+  flex-direction: column;
+  gap: 4px;
+  margin-top: auto;
+  border-top: 1px solid var(--border);
+  padding-top: 20px;
+}
+.testimonial-name { font-weight: 600; font-size: 0.95rem; color: var(--text-primary); }
+.testimonial-role { font-size: 0.8rem; color: var(--text-muted); letter-spacing: 0.02em; }
 
 /* ─── STAT CARDS ─────────────────────────────────────────── */
 .stat-card { text-align: center; padding: 32px 24px; }
@@ -414,23 +485,62 @@
 .stat-label { font-size: 0.82rem; color: var(--text-muted); letter-spacing: 0.06em; text-transform: uppercase; }
 
 /* ─── PROCESS STEPS ──────────────────────────────────────── */
-.process-step { text-align: center; padding: 24px; position: relative; }
+.process-step { 
+  text-align: center; 
+  position: relative; 
+  transition: transform var(--trans-base);
+}
+.process-step:hover { transform: translateY(-8px); }
+
+.step-img-wrap {
+  position: relative;
+  aspect-ratio: 1/1;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--border);
+}
+.step-img-wrap img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: transform var(--trans-slow);
+}
+.process-step:hover .step-img-wrap img { transform: scale(1.1); }
+
 .step-number {
-  width: 56px; height: 56px;
+  position: absolute;
+  top: 15px; left: 15px;
+  width: 42px; height: 42px;
   border-radius: 50%;
-  background: var(--gold-subtle);
-  border: 1.5px solid rgba(201,168,76,0.3);
+  background: var(--card-bg);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
   display: flex;
   align-items: center;
   justify-content: center;
-  margin: 0 auto 20px;
   font-family: var(--font-serif);
-  font-size: 1.25rem;
-  font-weight: 600;
+  font-size: 1rem;
+  font-weight: 700;
   color: var(--gold);
+  box-shadow: var(--shadow-sm);
+  z-index: 2;
+  border: 1px solid var(--gold-subtle);
 }
-.step-title { font-family: var(--font-serif); font-size: 1.1rem; font-weight: 600; margin-bottom: 10px; }
-.step-desc { font-size: 0.875rem; color: var(--text-muted); max-width: 200px; margin-inline: auto; }
+.step-title { 
+  font-family: var(--font-serif); 
+  font-size: 1.2rem; 
+  font-weight: 600; 
+  margin-bottom: 12px; 
+  color: var(--text-primary);
+}
+.step-desc { 
+  font-size: 0.9rem; 
+  color: var(--text-muted); 
+  line-height: 1.6;
+  max-width: 240px; 
+  margin-inline: auto; 
+}
 
 /* ─── QUICK VIEW MODAL ───────────────────────────────────── */
 .modal-overlay {
@@ -616,12 +726,23 @@
 .gallery-item-overlay {
   position: absolute;
   inset: 0;
-  background: rgba(44,40,37,0.4);
+  background: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0.8));
   display: flex;
   align-items: center;
   justify-content: center;
   opacity: 0;
   transition: opacity var(--trans-base);
+  padding: 20px;
+  text-align: center;
+}
+.gallery-item-overlay h4 { 
+  color: #FFFFFF !important; 
+  text-shadow: 0 2px 10px rgba(0,0,0,0.5); 
+  margin-bottom: 8px;
+}
+.gallery-item-overlay .caption { 
+  color: rgba(255,255,255,0.95) !important; 
+  text-shadow: 0 1px 5px rgba(0,0,0,0.5); 
 }
 .gallery-item:hover .gallery-item-overlay { opacity: 1; }
 
@@ -726,8 +847,14 @@
 }
 
 @media (max-width: 767px) {
-  .auth-card { padding: 36px 24px; }
+  .auth-card { padding: 36px 20px; }
   .gallery-masonry { columns: 1; }
+}
+
+@media (max-width: 480px) {
+  .auth-card { padding: 36px 15px !important; }
+  .remember-row { font-size: 0.75rem !important; gap: 6px !important; }
+  .remember-row label, .remember-row a { font-size: 0.75rem !important; }
 }
 
 @media (max-width: 575px) {

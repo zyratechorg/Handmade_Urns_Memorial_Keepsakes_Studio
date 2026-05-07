@@ -88,6 +88,16 @@
   --shadow-lg:        0 16px 48px rgba(0,0,0,0.48);
 }
 
+.dark .form-field, .dark .sort-select {
+  background-color: var(--bg-tertiary);
+  color: var(--text-primary);
+}
+
+.dark .sort-select option {
+  background-color: var(--bg-tertiary);
+  color: var(--text-primary);
+}
+
 /* ─── Base Reset ────────────────────────────────────────── */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -519,8 +529,16 @@ p { color: var(--text-secondary); font-size: 1rem; }
 /* ─── Compact Shop Grid ─────────────────────────────────── */
 .shop-compact-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-  gap: 24px;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 32px 24px;
+}
+
+@media (max-width: 575px) {
+  .shop-compact-grid {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+    margin-inline: auto;
+  }
 }
 
 .shop-card {
@@ -559,6 +577,7 @@ p { color: var(--text-secondary); font-size: 1rem; }
 .shop-card .card-body {
   padding: 16px;
   flex-grow: 1;
+  text-align: center;
 }
 
 .shop-card .card-cat {
@@ -566,21 +585,23 @@ p { color: var(--text-secondary); font-size: 1rem; }
   text-transform: uppercase;
   color: var(--gold);
   letter-spacing: 0.05em;
-  margin-bottom: 4px;
+  margin-bottom: 6px;
   display: block;
 }
 
 .shop-card .card-title {
   font-size: 1rem;
-  margin-bottom: 8px;
+  margin-bottom: 10px;
   font-family: var(--font-sans);
   font-weight: 600;
+  line-height: 1.4;
 }
 
 .shop-card .card-price {
-  font-size: 0.95rem;
-  font-weight: 500;
-  color: var(--text-primary);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--gold-dark);
+  margin-top: auto;
 }
 
 .shop-card .card-footer {
@@ -664,5 +685,16 @@ p { color: var(--text-secondary); font-size: 1rem; }
     width: 100px;
     height: 100px;
     padding: 16px;
+  }
+}
+/* ── Utility: Center Last Grid Item ── */
+@media (max-width: 1024px) and (min-width: 769px) {
+  .grid-center-last {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+  }
+  .grid-center-last > * {
+    flex: 0 1 calc(50% - 24px) !important;
   }
 }
