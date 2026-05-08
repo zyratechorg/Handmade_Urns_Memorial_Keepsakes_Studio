@@ -110,7 +110,7 @@
       padding-right: 20px;
     }
 
-    @media (max-width: 991px) {
+    @media (max-width: 768px) {
       .shop-layout {
         grid-template-columns: 1fr;
       }
@@ -119,7 +119,25 @@
         display: none;
       }
 
-      /* In real app, make this a mobile drawer */
+      .shop-toolbar {
+        flex-direction: column;
+        align-items: stretch !important;
+        padding: 16px !important;
+        gap: 20px !important;
+      }
+
+      .shop-categories-scroll {
+        width: 100%;
+        margin-inline: -4px; /* Slight offset for better scroll feel */
+        padding-bottom: 12px !important;
+      }
+
+      .sort-wrapper {
+        width: 100%;
+        justify-content: space-between;
+        padding-top: 16px;
+        border-top: 1px solid var(--border);
+      }
     }
   </style>
 </head>
@@ -201,7 +219,7 @@
         <li><a href="gallery.html" class="nav-link">Gallery</a></li>
         <li><a href="testimonials.html" class="nav-link">Reviews</a></li>
         <li><a href="contact.html" class="nav-link">Contact</a></li>
-        <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+
       </ul>
       <div class="drawer-icons">
         <button class="icon-btn" id="cartBtnM" aria-label="Cart">
@@ -277,8 +295,8 @@
 
         <!-- Top Filter Bar -->
         <div class="shop-toolbar reveal glass"
-          style="margin-bottom: 40px; padding: 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px;">
-          <div class="shop-categories-scroll" style="display: flex; gap: 12px; align-items: center; overflow-x: auto; padding-bottom: 4px; scrollbar-width: none; -ms-overflow-style: none;">
+          style="margin-bottom: 40px; padding: 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; overflow: hidden;">
+          <div class="shop-categories-scroll" style="display: flex; gap: 12px; align-items: center; overflow-x: auto; padding-bottom: 4px; scrollbar-width: none; -ms-overflow-style: none; -webkit-overflow-scrolling: touch; flex: 1; min-width: 0;">
             <style>
               .shop-categories-scroll::-webkit-scrollbar { display: none; }
             </style>
@@ -287,10 +305,10 @@
             <button class="btn btn-secondary btn-sm" style="border-radius: var(--radius-pill); white-space: nowrap;">Pet Memorials</button>
             <button class="btn btn-secondary btn-sm" style="border-radius: var(--radius-pill); white-space: nowrap;">Keepsake Jewelry</button>
           </div>
-          <div style="display: flex; align-items: center; gap: 16px;">
+          <div class="sort-wrapper" style="display: flex; align-items: center; gap: 16px; flex-shrink: 0;">
             <span style="font-size: 0.8rem; color: var(--text-muted);">Sort by:</span>
             <select class="sort-select"
-              style="border: 1px solid var(--border); padding: 8px 16px; border-radius: var(--radius-pill);">
+              style="border: 1px solid var(--border); padding: 8px 16px; border-radius: var(--radius-pill); background-color: transparent;">
               <option>Latest Arrivals</option>
               <option>Price: Low to High</option>
               <option>Price: High to Low</option>

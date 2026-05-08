@@ -70,25 +70,26 @@
         onsubmit="event.preventDefault(); window.showToast('Account created successfully!', 'success'); setTimeout(()=>window.location.href='dashboard.html', 1500);">
         <div class="form-group">
           <label class="form-label">Full Name</label>
-          <input type="text" class="form-field" placeholder="Full Name" required>
+          <input type="text" class="form-field" required>
         </div>
         <div class="form-group">
           <label class="form-label">Email Address</label>
-          <input type="email" class="form-field" placeholder="Email Address" required>
+          <input type="email" class="form-field" required>
         </div>
         <div class="form-group">
-          <input type="password" class="form-field" placeholder="Password" required>
+          <label class="form-label">Password</label>
+          <input type="password" class="form-field" required>
         </div>
         <div class="form-group">
           <label class="form-label">Confirm Password</label>
           <div class="input-icon-wrap">
-            <input type="password" class="form-field" placeholder="Confirm Password" required>
+            <input type="password" class="form-field" required>
           </div>
         </div>
 
         <div class="remember-row"
-          style="display: flex; align-items: center; gap: 8px; margin-bottom: 24px; text-align: left;">
-          <input type="checkbox" id="terms" required style="cursor: pointer; flex-shrink: 0;">
+          style="display: flex; align-items: center; justify-content: flex-start; gap: 8px; margin-bottom: 24px; text-align: left;">
+          <input type="checkbox" id="terms" required style="cursor: pointer; flex-shrink: 0; width: auto;">
           <label for="terms"
             style="font-size: 0.85rem; line-height: 1; cursor: pointer; color: var(--text-secondary); white-space: nowrap;">
             I agree to the <a href="#" style="color: var(--gold); font-weight: 600; text-decoration: none;">Terms and Conditions</a>
