@@ -128,7 +128,8 @@
 
       .shop-categories-scroll {
         width: 100%;
-        margin-inline: -4px; /* Slight offset for better scroll feel */
+        margin-inline: -4px;
+        /* Slight offset for better scroll feel */
         padding-bottom: 12px !important;
       }
 
@@ -145,67 +146,92 @@
 <body>
 
   <header class="site-header" id="siteHeader">
-  <div class="header-inner container-custom">
+    <div class="header-inner container-custom">
 
-    <!-- Logo -->
-    <a href="index.html" class="header-logo">
-      <span class="logo-icon">
-        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <ellipse cx="14" cy="17" rx="8" ry="10" stroke="currentColor" stroke-width="1.5"/>
-          <path d="M14 7C14 7 11 4 8 5C8 5 10 7 14 7Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
-          <path d="M14 7C14 7 17 4 20 5C20 5 18 7 14 7Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
-          <circle cx="14" cy="10" r="1.2" fill="currentColor"/>
-        </svg>
-      </span>
-      <span class="logo-text">
-        <span class="logo-main">Eterna</span>
-        <span class="logo-sub">Memorial Studio</span>
-      </span>
-    </a>
-
-    <!-- Primary Nav -->
-    <nav class="header-nav" id="headerNav" aria-label="Main navigation">
-      <ul class="nav-list">
-        <li><a href="index.html"  class="nav-link" data-page="home1">Home</a></li>
-        <li><a href="home2.html"  class="nav-link" data-page="home2">home 2</a></li>
-        <li><a href="about.html" class="nav-link" data-page="about">About</a></li>
-        <li><a href="shop.html"  class="nav-link" data-page="shop">Shop</a></li>
-        <li><a href="gallery.html" class="nav-link" data-page="gallery">Gallery</a></li>
-        <li><a href="testimonials.html" class="nav-link" data-page="testimonials">Reviews</a></li>
-        <li><a href="contact.html" class="nav-link" data-page="contact">Contact</a></li>
-      </ul>
-    </nav>
-
-    <!-- Icon Group -->
-    <div class="header-icons">
-      <!-- Cart -->
-      <button class="icon-btn" id="cartBtn" aria-label="Shopping cart" title="Cart">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
-        <span class="cart-count" id="cartCount">0</span>
-      </button>
-
-      <!-- RTL -->
-      <button class="icon-btn" id="rtlBtn" aria-label="Toggle RTL" title="Toggle RTL">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10H7M21 6H7M21 14H3M21 18H3"/></svg>
-      </button>
-
-      <!-- Dark/Light -->
-      <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode" title="Toggle theme">
-        <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-        <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="display:none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-      </button>
-
-      <!-- Login / Profile -->
-      <a href="login.html" class="icon-btn" aria-label="Login" title="Login">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      <!-- Logo -->
+      <a href="index.html" class="header-logo">
+        <span class="logo-icon">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="14" cy="17" rx="8" ry="10" stroke="currentColor" stroke-width="1.5" />
+            <path d="M14 7C14 7 11 4 8 5C8 5 10 7 14 7Z" stroke="currentColor" stroke-width="1.3"
+              stroke-linejoin="round" />
+            <path d="M14 7C14 7 17 4 20 5C20 5 18 7 14 7Z" stroke="currentColor" stroke-width="1.3"
+              stroke-linejoin="round" />
+            <circle cx="14" cy="10" r="1.2" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="logo-text">
+          <span class="logo-main">Eterna</span>
+          <span class="logo-sub">Memorial Studio</span>
+        </span>
       </a>
-    </div>
 
-    <!-- Hamburger -->
-    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
+      <!-- Primary Nav -->
+      <nav class="header-nav" id="headerNav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link" data-page="home1">Home</a></li>
+          <li><a href="home2.html" class="nav-link" data-page="home2">Home 2</a></li>
+          <li><a href="about.html" class="nav-link" data-page="about">About</a></li>
+          <li><a href="shop.html" class="nav-link" data-page="shop">Shop</a></li>
+          <li><a href="gallery.html" class="nav-link" data-page="gallery">Gallery</a></li>
+          <li><a href="testimonials.html" class="nav-link" data-page="testimonials">Reviews</a></li>
+          <li><a href="contact.html" class="nav-link" data-page="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Icon Group -->
+      <div class="header-icons">
+        <!-- Cart -->
+        <button class="icon-btn" id="cartBtn" aria-label="Shopping cart" title="Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+            stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1" />
+            <circle cx="20" cy="21" r="1" />
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+          </svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+
+        <!-- RTL -->
+        <button class="icon-btn" id="rtlBtn" aria-label="Toggle RTL" title="Toggle RTL">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 9h8"/><path d="M13 6l3 3-3 3"/><path d="M16 15H8"/><path d="M11 12l-3 3 3 3"/></svg>
+        </button>
+
+        <!-- Dark/Light -->
+        <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode" title="Toggle theme">
+          <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+          <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="display:none">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+
+        <!-- Login / Profile -->
+        <a href="login.html" class="icon-btn" aria-label="Login" title="Login">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+            <circle cx="12" cy="7" r="4" />
+          </svg>
+        </a>
+      </div>
+
+      <!-- Hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
 
   </header>
   <!-- Mobile Drawer -->
@@ -213,7 +239,7 @@
     <div class="drawer-inner">
       <ul class="drawer-nav">
         <li><a href="index.html" class="nav-link">Home</a></li>
-        <li><a href="home2.html" class="nav-link">home 2</a></li>
+        <li><a href="home2.html" class="nav-link">Home 2</a></li>
         <li><a href="about.html" class="nav-link">About</a></li>
         <li><a href="shop.html" class="nav-link">Shop</a></li>
         <li><a href="gallery.html" class="nav-link">Gallery</a></li>
@@ -232,10 +258,7 @@
           <span class="cart-count" id="cartCountM">0</span>
         </button>
         <button class="icon-btn" id="rtlBtnM" aria-label="RTL">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
-            stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 10H7M21 6H7M21 14H3M21 18H3" />
-          </svg>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 9h8"/><path d="M13 6l3 3-3 3"/><path d="M16 15H8"/><path d="M11 12l-3 3 3 3"/></svg>
         </button>
         <button class="icon-btn" id="themeBtnM" aria-label="Theme">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
@@ -258,18 +281,9 @@
             <circle cx="12" cy="7" r="4" />
           </svg>
         </a>
-        <a href="register.html" class="icon-btn" aria-label="Register">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
-            stroke-linecap="round" stroke-linejoin="round">
-            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
-            <circle cx="9" cy="7" r="4" />
-            <line x1="19" y1="8" x2="19" y2="14" />
-            <line x1="22" y1="11" x2="16" y2="11" />
-          </svg>
-        </a>
-      </div>
       </div>
     </div>
+  </div>
   </div>
   <div class="drawer-overlay" id="drawerOverlay"></div>
 
@@ -296,14 +310,21 @@
         <!-- Top Filter Bar -->
         <div class="shop-toolbar reveal glass"
           style="margin-bottom: 40px; padding: 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; overflow: hidden;">
-          <div class="shop-categories-scroll" style="display: flex; gap: 12px; align-items: center; overflow-x: auto; padding-bottom: 4px; scrollbar-width: none; -ms-overflow-style: none; -webkit-overflow-scrolling: touch; flex: 1; min-width: 0;">
+          <div class="shop-categories-scroll"
+            style="display: flex; gap: 12px; align-items: center; overflow-x: auto; padding-bottom: 4px; scrollbar-width: none; -ms-overflow-style: none; -webkit-overflow-scrolling: touch; flex: 1; min-width: 0;">
             <style>
-              .shop-categories-scroll::-webkit-scrollbar { display: none; }
+              .shop-categories-scroll::-webkit-scrollbar {
+                display: none;
+              }
             </style>
-            <button class="btn btn-secondary btn-sm active" style="border-radius: var(--radius-pill); white-space: nowrap;">All Tributes</button>
-            <button class="btn btn-secondary btn-sm" style="border-radius: var(--radius-pill); white-space: nowrap;">Cremation Urns</button>
-            <button class="btn btn-secondary btn-sm" style="border-radius: var(--radius-pill); white-space: nowrap;">Pet Memorials</button>
-            <button class="btn btn-secondary btn-sm" style="border-radius: var(--radius-pill); white-space: nowrap;">Keepsake Jewelry</button>
+            <button class="btn btn-secondary btn-sm active"
+              style="border-radius: var(--radius-pill); white-space: nowrap;">All Tributes</button>
+            <button class="btn btn-secondary btn-sm"
+              style="border-radius: var(--radius-pill); white-space: nowrap;">Cremation Urns</button>
+            <button class="btn btn-secondary btn-sm" style="border-radius: var(--radius-pill); white-space: nowrap;">Pet
+              Memorials</button>
+            <button class="btn btn-secondary btn-sm"
+              style="border-radius: var(--radius-pill); white-space: nowrap;">Keepsake Jewelry</button>
           </div>
           <div class="sort-wrapper" style="display: flex; align-items: center; gap: 16px; flex-shrink: 0;">
             <span style="font-size: 0.8rem; color: var(--text-muted);">Sort by:</span>
@@ -320,8 +341,7 @@
           <!-- Product 1 -->
           <div class="shop-card reveal">
             <div class="card-img">
-              <img src="assets/images/ceramic_urn.png"
-                alt="Hand-thrown Urn">
+              <img src="assets/images/ceramic_urn.png" alt="Hand-thrown Urn">
             </div>
             <div class="card-body">
               <span class="card-cat">Ceramic</span>
@@ -329,13 +349,15 @@
               <div class="card-price">$210.00</div>
             </div>
             <div class="card-footer">
-              <button class="btn btn-primary btn-sm btn-full" onclick="window.addToCart('prod', 'Memorial Item', 249, '')">Add to Cart</button>
+              <button class="btn btn-primary btn-sm btn-full"
+                onclick="window.addToCart('prod', 'Memorial Item', 249, '')">Add to Cart</button>
             </div>
           </div>
           <!-- Product 2 -->
           <div class="shop-card reveal">
             <div class="card-img">
-              <img src="https://images.pexels.com/photos/101808/pexels-photo-101808.jpeg?auto=compress&cs=tinysrgb&w=600"
+              <img
+                src="https://images.pexels.com/photos/101808/pexels-photo-101808.jpeg?auto=compress&cs=tinysrgb&w=600"
                 alt="Marble Memorial">
             </div>
             <div class="card-body">
@@ -344,14 +366,14 @@
               <div class="card-price">$450.00</div>
             </div>
             <div class="card-footer">
-              <button class="btn btn-primary btn-sm btn-full" onclick="window.addToCart('prod', 'Memorial Item', 249, '')">Add to Cart</button>
+              <button class="btn btn-primary btn-sm btn-full"
+                onclick="window.addToCart('prod', 'Memorial Item', 249, '')">Add to Cart</button>
             </div>
           </div>
           <!-- Product 3 -->
           <div class="shop-card reveal">
             <div class="card-img">
-              <img src="assets/images/wooden_keepsake_box_1778105825322.png"
-                alt="Wooden Keepsake">
+              <img src="assets/images/wooden_keepsake_box_1778105825322.png" alt="Wooden Keepsake">
             </div>
             <div class="card-body">
               <span class="card-cat">Wood</span>
@@ -359,14 +381,14 @@
               <div class="card-price">$165.00</div>
             </div>
             <div class="card-footer">
-              <button class="btn btn-primary btn-sm btn-full" onclick="window.addToCart('prod', 'Memorial Item', 249, '')">Add to Cart</button>
+              <button class="btn btn-primary btn-sm btn-full"
+                onclick="window.addToCart('prod', 'Memorial Item', 249, '')">Add to Cart</button>
             </div>
           </div>
           <!-- Product 4 -->
           <div class="shop-card reveal">
             <div class="card-img">
-              <img src="assets/images/glass_orb.png"
-                alt="Crystalline Orb">
+              <img src="assets/images/glass_orb.png" alt="Crystalline Orb">
             </div>
             <div class="card-body">
               <span class="card-cat">Glass</span>
@@ -374,14 +396,14 @@
               <div class="card-price">$280.00</div>
             </div>
             <div class="card-footer">
-              <button class="btn btn-primary btn-sm btn-full" onclick="window.addToCart('prod', 'Memorial Item', 249, '')">Add to Cart</button>
+              <button class="btn btn-primary btn-sm btn-full"
+                onclick="window.addToCart('prod', 'Memorial Item', 249, '')">Add to Cart</button>
             </div>
           </div>
           <!-- Product 5 -->
           <div class="shop-card reveal">
             <div class="card-img">
-              <img src="assets/images/memorial_jewelry.png"
-                alt="Jewelry Pendant">
+              <img src="assets/images/memorial_jewelry.png" alt="Jewelry Pendant">
             </div>
             <div class="card-body">
               <span class="card-cat">Jewelry</span>
@@ -389,14 +411,14 @@
               <div class="card-price">$320.00</div>
             </div>
             <div class="card-footer">
-              <button class="btn btn-primary btn-sm btn-full" onclick="window.addToCart('prod', 'Memorial Item', 249, '')">Add to Cart</button>
+              <button class="btn btn-primary btn-sm btn-full"
+                onclick="window.addToCart('prod', 'Memorial Item', 249, '')">Add to Cart</button>
             </div>
           </div>
           <!-- Product 6 -->
           <div class="shop-card reveal">
             <div class="card-img">
-              <img src="assets/images/premium_dark_urn_hero_1778105877281.png"
-                alt="Bronze Urn">
+              <img src="assets/images/premium_dark_urn_hero_1778105877281.png" alt="Bronze Urn">
             </div>
             <div class="card-body">
               <span class="card-cat">Metal</span>
@@ -404,14 +426,14 @@
               <div class="card-price">$1,450.00</div>
             </div>
             <div class="card-footer">
-              <button class="btn btn-primary btn-sm btn-full" onclick="window.addToCart('prod', 'Memorial Item', 249, '')">Add to Cart</button>
+              <button class="btn btn-primary btn-sm btn-full"
+                onclick="window.addToCart('prod', 'Memorial Item', 249, '')">Add to Cart</button>
             </div>
           </div>
           <!-- Product 7 -->
           <div class="shop-card reveal">
             <div class="card-img">
-              <img src="assets/images/candle_holder.png"
-                alt="Candle Memorial">
+              <img src="assets/images/candle_holder.png" alt="Candle Memorial">
             </div>
             <div class="card-body">
               <span class="card-cat">Specialty</span>
@@ -419,14 +441,14 @@
               <div class="card-price">$95.00</div>
             </div>
             <div class="card-footer">
-              <button class="btn btn-primary btn-sm btn-full" onclick="window.addToCart('prod', 'Memorial Item', 249, '')">Add to Cart</button>
+              <button class="btn btn-primary btn-sm btn-full"
+                onclick="window.addToCart('prod', 'Memorial Item', 249, '')">Add to Cart</button>
             </div>
           </div>
           <!-- Product 8 -->
           <div class="shop-card reveal">
             <div class="card-img">
-              <img src="assets/images/eco_urn.png"
-                alt="Eco Burial">
+              <img src="assets/images/eco_urn.png" alt="Eco Burial">
             </div>
             <div class="card-body">
               <span class="card-cat">Eco</span>
@@ -434,13 +456,15 @@
               <div class="card-price">$75.00</div>
             </div>
             <div class="card-footer">
-              <button class="btn btn-primary btn-sm btn-full" onclick="window.addToCart('prod', 'Memorial Item', 249, '')">Add to Cart</button>
+              <button class="btn btn-primary btn-sm btn-full"
+                onclick="window.addToCart('prod', 'Memorial Item', 249, '')">Add to Cart</button>
             </div>
           </div>
           <!-- Product 9 -->
           <div class="shop-card reveal">
             <div class="card-img">
-              <img src="https://images.pexels.com/photos/404280/pexels-photo-404280.jpeg?auto=compress&cs=tinysrgb&w=600"
+              <img
+                src="https://images.pexels.com/photos/404280/pexels-photo-404280.jpeg?auto=compress&cs=tinysrgb&w=600"
                 alt="Copper Memorial">
             </div>
             <div class="card-body">
@@ -449,14 +473,14 @@
               <div class="card-price">$380.00</div>
             </div>
             <div class="card-footer">
-              <button class="btn btn-primary btn-sm btn-full" onclick="window.addToCart('prod', 'Memorial Item', 249, '')">Add to Cart</button>
+              <button class="btn btn-primary btn-sm btn-full"
+                onclick="window.addToCart('prod', 'Memorial Item', 249, '')">Add to Cart</button>
             </div>
           </div>
           <!-- Product 10 -->
           <div class="shop-card reveal">
             <div class="card-img">
-              <img src="assets/images/ceramic_urn.png"
-                alt="Celadon Urn">
+              <img src="assets/images/ceramic_urn.png" alt="Celadon Urn">
             </div>
             <div class="card-body">
               <span class="card-cat">Ceramic</span>
@@ -464,28 +488,32 @@
               <div class="card-price">$240.00</div>
             </div>
             <div class="card-footer">
-              <button class="btn btn-primary btn-sm btn-full" onclick="window.addToCart('prod', 'Memorial Item', 249, '')">Add to Cart</button>
+              <button class="btn btn-primary btn-sm btn-full"
+                onclick="window.addToCart('prod', 'Memorial Item', 249, '')">Add to Cart</button>
             </div>
           </div>
           <!-- Product 11 -->
           <div class="shop-card reveal">
             <div class="card-img">
-              <img src="https://images.pexels.com/photos/1334600/pexels-photo-1334600.jpeg?auto=compress&cs=tinysrgb&w=600"
+              <img
+                src="https://images.pexels.com/photos/1334600/pexels-photo-1334600.jpeg?auto=compress&cs=tinysrgb&w=600"
                 alt="Zebrawood Memorial">
             </div>
             <div class="card-body">
               <span class="card-cat">Wood</span>
-              <h4 class="card-title">Zebrawood Legacy Chest</h4>
+              <h4 class="card-title">Zebrawood Legacy </h4>
               <div class="card-price">$195.00</div>
             </div>
             <div class="card-footer">
-              <button class="btn btn-primary btn-sm btn-full" onclick="window.addToCart('prod', 'Memorial Item', 249, '')">Add to Cart</button>
+              <button class="btn btn-primary btn-sm btn-full"
+                onclick="window.addToCart('prod', 'Memorial Item', 249, '')">Add to Cart</button>
             </div>
           </div>
           <!-- Product 12 -->
           <div class="shop-card reveal">
             <div class="card-img">
-              <img src="https://images.pexels.com/photos/1109541/pexels-photo-1109541.jpeg?auto=compress&cs=tinysrgb&w=600"
+              <img
+                src="https://images.pexels.com/photos/1109541/pexels-photo-1109541.jpeg?auto=compress&cs=tinysrgb&w=600"
                 alt="Terra Cotta">
             </div>
             <div class="card-body">
@@ -494,28 +522,32 @@
               <div class="card-price">$185.00</div>
             </div>
             <div class="card-footer">
-              <button class="btn btn-primary btn-sm btn-full" onclick="window.addToCart('prod', 'Memorial Item', 249, '')">Add to Cart</button>
+              <button class="btn btn-primary btn-sm btn-full"
+                onclick="window.addToCart('prod', 'Memorial Item', 249, '')">Add to Cart</button>
             </div>
           </div>
           <!-- Product 13 -->
           <div class="shop-card reveal">
             <div class="card-img">
-              <img src="https://images.pexels.com/photos/2209531/pexels-photo-2209531.jpeg?auto=compress&cs=tinysrgb&w=600"
+              <img
+                src="https://images.pexels.com/photos/2209531/pexels-photo-2209531.jpeg?auto=compress&cs=tinysrgb&w=600"
                 alt="Primordial Vessel">
             </div>
             <div class="card-body">
               <span class="card-cat">Artisan</span>
-              <h4 class="card-title">Hand-Carved Stone Petal</h4>
+              <h4 class="card-title">Hand-Carved Stone </h4>
               <div class="card-price">$920.00</div>
             </div>
             <div class="card-footer">
-              <button class="btn btn-primary btn-sm btn-full" onclick="window.addToCart('prod', 'Memorial Item', 249, '')">Add to Cart</button>
+              <button class="btn btn-primary btn-sm btn-full"
+                onclick="window.addToCart('prod', 'Memorial Item', 249, '')">Add to Cart</button>
             </div>
           </div>
           <!-- Product 14 -->
           <div class="shop-card reveal">
             <div class="card-img">
-              <img src="https://images.pexels.com/photos/668298/pexels-photo-668298.jpeg?auto=compress&cs=tinysrgb&w=600"
+              <img
+                src="https://images.pexels.com/photos/668298/pexels-photo-668298.jpeg?auto=compress&cs=tinysrgb&w=600"
                 alt="Ametrine Orb">
             </div>
             <div class="card-body">
@@ -524,13 +556,15 @@
               <div class="card-price">$310.00</div>
             </div>
             <div class="card-footer">
-              <button class="btn btn-primary btn-sm btn-full" onclick="window.addToCart('prod', 'Memorial Item', 249, '')">Add to Cart</button>
+              <button class="btn btn-primary btn-sm btn-full"
+                onclick="window.addToCart('prod', 'Memorial Item', 249, '')">Add to Cart</button>
             </div>
           </div>
           <!-- Product 15 -->
           <div class="shop-card reveal">
             <div class="card-img">
-              <img src="https://images.pexels.com/photos/3316924/pexels-photo-3316924.jpeg?auto=compress&cs=tinysrgb&w=600"
+              <img
+                src="https://images.pexels.com/photos/3316924/pexels-photo-3316924.jpeg?auto=compress&cs=tinysrgb&w=600"
                 alt="White Stone">
             </div>
             <div class="card-body">
@@ -539,7 +573,8 @@
               <div class="card-price">$1,200.00</div>
             </div>
             <div class="card-footer">
-              <button class="btn btn-primary btn-sm btn-full" onclick="window.addToCart('prod', 'Memorial Item', 249, '')">Add to Cart</button>
+              <button class="btn btn-primary btn-sm btn-full"
+                onclick="window.addToCart('prod', 'Memorial Item', 249, '')">Add to Cart</button>
             </div>
           </div>
 
@@ -601,12 +636,27 @@
       <div class="footer-grid artisan-journey-grid" style="display: grid; gap: 40px; align-items: center;">
         <style>
           @media (min-width: 992px) {
-            .artisan-journey-grid { grid-template-columns: 1fr 1fr; gap: 80px; }
-            .artisan-journey-grid .artisan-img { order: -1; }
+            .artisan-journey-grid {
+              grid-template-columns: 1fr 1fr;
+              gap: 80px;
+            }
+
+            .artisan-journey-grid .artisan-img {
+              order: -1;
+            }
           }
+
           @media (max-width: 991px) {
-            .artisan-journey-grid { grid-template-columns: 1fr; text-align: center; }
-            .artisan-journey-grid .artisan-journey-steps { text-align: left; max-width: 500px; margin-inline: auto; }
+            .artisan-journey-grid {
+              grid-template-columns: 1fr;
+              text-align: center;
+            }
+
+            .artisan-journey-grid .artisan-journey-steps {
+              text-align: left;
+              max-width: 500px;
+              margin-inline: auto;
+            }
           }
         </style>
         <div class="reveal artisan-text">
@@ -614,21 +664,27 @@
           <h2 style="margin-bottom: 32px;">How We Create <br>Your Tribute</h2>
           <div class="artisan-journey-steps" style="display: flex; flex-direction: column; gap: 32px;">
             <div style="display: flex; gap: 24px;">
-              <div style="flex-shrink: 0; width: 48px; height: 48px; border-radius: 50%; background: var(--gold); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 600;">1</div>
+              <div
+                style="flex-shrink: 0; width: 48px; height: 48px; border-radius: 50%; background: var(--gold); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 600;">
+                1</div>
               <div>
                 <h4 style="margin-bottom: 8px;">Consultation</h4>
                 <p style="font-size: 0.9rem;">We begin with a conversation to understand the life we are honoring.</p>
               </div>
             </div>
             <div style="display: flex; gap: 24px;">
-              <div style="flex-shrink: 0; width: 48px; height: 48px; border-radius: 50%; background: var(--gold); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 600;">2</div>
+              <div
+                style="flex-shrink: 0; width: 48px; height: 48px; border-radius: 50%; background: var(--gold); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 600;">
+                2</div>
               <div>
                 <h4 style="margin-bottom: 8px;">Creation</h4>
                 <p style="font-size: 0.9rem;">Our artisans meticulously hand-craft the vessel over several weeks.</p>
               </div>
             </div>
             <div style="display: flex; gap: 24px;">
-              <div style="flex-shrink: 0; width: 48px; height: 48px; border-radius: 50%; background: var(--gold); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 600;">3</div>
+              <div
+                style="flex-shrink: 0; width: 48px; height: 48px; border-radius: 50%; background: var(--gold); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 600;">
+                3</div>
               <div>
                 <h4 style="margin-bottom: 8px;">Completion</h4>
                 <p style="font-size: 0.9rem;">The final piece is polished, inspected, and delivered with reverence.</p>

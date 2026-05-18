@@ -463,11 +463,23 @@
 }
 .testimonial-author { 
   display: flex; 
-  flex-direction: column;
-  gap: 4px;
+  align-items: center;
+  gap: 16px;
   margin-top: auto;
   border-top: 1px solid var(--border);
   padding-top: 20px;
+}
+.testimonial-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.testimonial-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
 }
 .testimonial-name { font-weight: 600; font-size: 0.95rem; color: var(--text-primary); }
 .testimonial-role { font-size: 0.8rem; color: var(--text-muted); letter-spacing: 0.02em; }
