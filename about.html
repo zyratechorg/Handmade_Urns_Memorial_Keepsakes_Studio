@@ -378,7 +378,7 @@
   <script src="assets/js/main.js"></script>
   <script>
     // FAQ Toggle logic (specific to this page)
-    document.addEventListener('component:loaded', () => {
+    function initFaq() {
       document.querySelectorAll('.faq-question').forEach(btn => {
         btn.addEventListener('click', () => {
           const item = btn.parentElement;
@@ -390,7 +390,13 @@
           if (!isOpen) item.classList.add('open');
         });
       });
-    });
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initFaq);
+    } else {
+      initFaq();
+    }
   </script>
 </body>
 </html>
