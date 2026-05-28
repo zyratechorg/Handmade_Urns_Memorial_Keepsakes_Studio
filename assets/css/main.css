@@ -239,9 +239,9 @@ p { color: var(--text-secondary); font-size: 1rem; }
   transform: translateY(-1px);
 }
 
-.btn-lg { padding: 16px 44px; font-size: 0.95rem; }
-.btn-sm { padding: 9px 22px; font-size: 0.82rem; }
-.btn-full { width: 100%; }
+.btn-lg, .btn.btn-lg { padding: 16px 44px; font-size: 0.95rem; }
+.btn-sm, .btn.btn-sm { padding: 9px 22px; font-size: 0.82rem; }
+.btn-full, .btn.btn-full { width: 100% !important; max-width: none !important; }
 
 /* ─── Card ───────────────────────────────────────────────── */
 .card-memorial {
