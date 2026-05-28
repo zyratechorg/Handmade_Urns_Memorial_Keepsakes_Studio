@@ -85,6 +85,31 @@
         justify-content: center;
       }
     }
+
+    /* Curated Section & Stats Section Spacing Adjustments */
+    .home2-curated-section {
+      padding-block-end: 64px !important;
+      padding-bottom: 64px !important;
+    }
+    .home2-stats-section {
+      padding-block-start: 48px !important;
+      padding-block-end: 64px !important;
+      padding-top: 48px !important;
+      padding-bottom: 64px !important;
+    }
+    
+    @media (max-width: 991px) {
+      .home2-curated-section {
+        padding-block-end: 32px !important;
+        padding-bottom: 32px !important;
+      }
+      .home2-stats-section {
+        padding-block-start: 32px !important;
+        padding-block-end: 32px !important;
+        padding-top: 32px !important;
+        padding-bottom: 32px !important;
+      }
+    }
   </style>
 </head>
 
@@ -311,7 +336,7 @@
     </section>
 
     <!-- Featured Masterpieces -->
-    <section class="section text-center" style="background-color: #1a1714;">
+    <section class="section text-center home2-curated-section" style="background-color: #1a1714;">
       <div class="container-custom">
         <div class="section-header reveal">
           <span class="overline" style="color: var(--gold-light);">Curated</span>
@@ -437,7 +462,7 @@
     </section>
 
     <!-- Stat Counter -->
-    <section class="section" style="background-color: #131110; color: #fff;">
+    <section class="section home2-stats-section" style="background-color: #131110; color: #fff;">
       <div class="container-custom">
         <div class="masterpiece-grid" style="grid-template-columns: repeat(3, 1fr); text-align: center;">
           <div class="stat-card reveal">
